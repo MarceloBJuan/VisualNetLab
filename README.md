@@ -14,7 +14,7 @@ El objetivo principal del proyecto es repasar y aplicar conceptos de programaci�
 
 ## Estado actual del proyecto
 
-Versión actual: **v0.2**
+Versión actual: **v1.0**
 
 Actualmente el proyecto permite:
 
