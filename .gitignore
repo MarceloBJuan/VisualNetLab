@@ -1,0 +1,22 @@
+# Ejecutables
+*.exe
+
+# Archivos objeto
+*.o
+*.obj
+
+# Archivos de depuración
+*.pdb
+*.ilk
+
+# Carpetas de compilación
+build/
+bin/
+obj/
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
